@@ -22,7 +22,7 @@ const BROWSER_UA =
   'Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36';
 
 // 1) Paste your Geoapify key between the quotes
-const GEOAPIFY_KEY = '0f4d951dce6040cda094249fe3f685ed';
+const GEOAPIFY_KEY = process.env.EXPO_PUBLIC_GEOAPIFY_KEY ?? '';
 // 2) true = search results only from India
 const ONLY_INDIA = true;
 
